@@ -1,2 +1,2 @@
-# LE_11
+# LE11
 Learning exercise 11
