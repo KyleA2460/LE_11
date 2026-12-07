@@ -23,7 +23,7 @@ module counter_fsm_tb;
   reg en,clk,reset;
   wire out1, out2;
   wire [3:0] pulse, terminal_count;
-  wire [3:0] MyTen = 4'd3;
+  wire [3:0] MyTen = 4'd5;
   wire [3:0] MyOne = 4'd9;
   // Instantiate design under test
   state_cntr U1(
